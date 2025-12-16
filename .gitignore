@@ -1,0 +1,43 @@
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+ENV/
+env/
+.venv/
+
+# IDE / Editor settings
+.idea/
+.vscode/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Build / Dist
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Ignore general media files created during usage 
+*.wav
+*.png
+*.jpg
+*.jpeg
+*.bmp
+
+# ! BUT allow test data 
+!tests/images/*.png
+!tests/sound/*.wav
+!screenshots/*.png

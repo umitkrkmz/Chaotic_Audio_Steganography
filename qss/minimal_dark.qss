@@ -1,0 +1,102 @@
+/* ====== DARK ====== */
+QWidget {
+    background: #0F172A;
+    color: #E5E7EB;
+    font-family: "Segoe UI", "Inter", "Arial";
+    font-size: 8pt;
+}
+
+QLabel[role="muted"] { color: #94A3B8; }
+QLabel[role="title"], QGroupBox::title { font-weight: 600; }
+
+/* Inputs */
+QLineEdit, QTextEdit, QPlainTextEdit {
+    background: #111827;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 4px 6px;
+    selection-background-color: #60A5FA;
+    selection-color: #0B1220;
+}
+QLineEdit:focus, QTextEdit:focus, QPlainTextEdit:focus { border: 2px solid #60A5FA; }
+
+/* ComboBox */
+QComboBox {
+    background: #111827;
+    border: 1px solid #334155;
+    border-radius: 8px;
+    padding: 4px 8px;
+    color: #E5E7EB;
+}
+QComboBox:focus { border: 2px solid #60A5FA; }
+QComboBox::drop-down { width: 24px; border: 0; margin-right: 4px; }
+QComboBox::down-arrow { image: none; }
+
+/* Buttons */
+QPushButton {
+    border: 1px solid transparent;
+    background: #1F2937;
+    color: #E5E7EB;
+    border-radius: 10px;
+    padding: 6px 12px;
+    font-weight: 600;
+}
+QPushButton:hover { background: #273249; }
+QPushButton:pressed { background: #1B2436; }
+QPushButton:disabled { background: #1F2937; color: #64748B; border-color: #2A364C; }
+
+QPushButton[role="primary"] { background: #3B82F6; color: white; }
+QPushButton[role="primary"]:hover { background: #2563EB; }
+QPushButton[role="primary"]:pressed { background: #1E40AF; }
+
+/* GroupBox */
+QGroupBox {
+    background: #111827;
+    border: 1px solid #334155;
+    border-radius: 12px;
+    margin-top: 12px;
+    padding: 8px;
+}
+QGroupBox::title {
+    subcontrol-origin: margin;
+    left: 10px;
+    padding: 0 4px;
+    color: #E5E7EB;
+    font-weight: 600;
+}
+
+/* Tabs */
+QTabWidget::pane {
+    border: 1px solid #334155;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    top: -1px;
+    background: #111827;
+}
+QTabBar::tab {
+    background: transparent;
+    color: #94A3B8;
+    padding: 6px 12px;
+    border: 1px solid transparent;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    margin-right: 4px;
+}
+QTabBar::tab:selected {
+    background: #111827;
+    color: #E5E7EB;
+    border: 1px solid #334155;
+    border-bottom-color: #111827;
+    font-weight: 600;
+}
+
+/* Radio & Check */
+QRadioButton::indicator, QCheckBox::indicator { width: 16px; height: 16px; }
+QRadioButton::indicator {
+    border-radius: 8px; border: 1px solid #334155; background: #111827;
+}
+QRadioButton::indicator:checked { background: #3B82F6; border-color: #3B82F6; }
+QCheckBox::indicator {
+    border: 1px solid #334155; border-radius: 4px; background: #111827;
+}
+QCheckBox::indicator:checked { background: #3B82F6; border-color: #3B82F6; }

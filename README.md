@@ -17,8 +17,8 @@
 
 ## 📖 Overview
 
-This repository provides the **official Python implementation** of the research presented in the article:
-> **Secure Audio Steganography using Vectorized LSB and Chaos-Based Encryption** > *Zeynel Ümit Korkmaz*, *Fahrettin Horasan*, *Zeynep Çetinkaya* > *Electrical Engineering and Energy*, **Online First (2025)** > DOI: [10.64470/elene.2025.12](https://doi.org/10.64470/elene.2025.12)
+This repository contains the official Python implementation of the hybrid security framework proposed in the paper:  
+**"Secure Audio Steganography using Vectorized LSB and Chaos-Based Encryption"**, published in *Electrical Engineering and Energy*, **Volume 4, Issue 3, pp. 68-86 (2025)**.
 
 The project implements a hybrid security framework that combines **7 different chaotic maps** with **Least Significant Bit (LSB)** steganography. Unlike traditional loop-based methods, this tool utilizes **NumPy-based vectorization** to ensure high computational efficiency for embedding image or text data into `.wav` audio files.
 
@@ -102,17 +102,20 @@ Sample images (`Baboon`, `Cameraman`, `Pepper`) and SQAM audio files used in the
 
 If you use this code or findings in your research, please cite:
 
-> **Korkmaz, Z. Ü., Horasan, F., & Çetinkaya, Z. (2025).** Secure Audio Steganography using Vectorized LSB and Chaos-Based Encryption. *Electrical Engineering and Energy*. Advance online publication. https://doi.org/10.64470/elene.2025.12
+> **Korkmaz, Z. Ü., Horasan, F., & Çetinkaya, Z. (2025).** Secure Audio Steganography Using Vectorized LSB and Chaos-Based Encryption. *Electrical Engineering and Energy*, 4(3), 68-86. https://doi.org/10.64470/elene.2025.12
 
 **BibTeX:**
 ```bibtex
 @article{korkmaz2025secure,
-  title={Secure Audio Steganography using Vectorized LSB and Chaos-Based Encryption},
+  title={Secure Audio Steganography Using Vectorized LSB and Chaos-Based Encryption},
   author={Korkmaz, Zeynel Ümit and Horasan, Fahrettin and Çetinkaya, Zeynep},
   journal={Electrical Engineering and Energy},
+  volume={4},
+  number={3},
+  pages={68--86},
   year={2025},
   doi={10.64470/elene.2025.12},
-  note={Online First}
+  url={https://doi.org/10.64470/elene.2025.12}
 }
 ```
 
